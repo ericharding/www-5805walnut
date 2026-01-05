@@ -1,0 +1,11 @@
+{
+  "name": "5805-walnut-property",
+  "version": "1.0.0",
+  "description": "Static property rental website for 5805 Walnut Cove Drive",
+  "scripts": {
+    "build:css": "sass assets/css/styles.scss assets/css/styles.css && sass assets/css/responsive.scss assets/css/responsive.css"
+  },
+  "devDependencies": {
+    "sass": "^1.70.0"
+  }
+}

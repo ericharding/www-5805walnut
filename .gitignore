@@ -1,0 +1,6 @@
+themeforest/
+node_modules/
+.npm/
+package-lock.json
+pnpm-lock.yaml
+.pnpm-store/
